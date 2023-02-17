@@ -1,3 +1,4 @@
+# Feb 19, 2023
 ## Pre meeting requirements:
 * Read up from the given tasks
 * Download VS code
