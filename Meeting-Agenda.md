@@ -14,4 +14,6 @@
 ## Setting up for success for Week 5 tasks
 * Brief walkthrough of Postman
 * Create a sample rest api endpoint to test in Postman
-* Show some git techniques 
+* Show some git techniques
+* Discuss about the tickets 
+* Assign tickets
