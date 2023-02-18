@@ -11,7 +11,7 @@
 * Create node js project
 * Initiate the project with libraries for React, Jest (etc in the week 4 baseline)
 
-## Setting up for success for Week 5 tasks
+## Setting up for success for Week 5 tasks and Sprint Planning
 * Brief walkthrough of Postman
 * Create a sample rest api endpoint to test in Postman
 * Show some git techniques
