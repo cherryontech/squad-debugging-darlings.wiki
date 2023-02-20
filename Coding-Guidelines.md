@@ -3,4 +3,4 @@
 
 2. If your work is pertaining to a specific ticket - create branches name as `DEV-{ticket#}`, example `DEV-1`
 
-3. If you work doesn't belong to a specific ticket - create a branch with the name as `TEST-{work/featurename}`, example `TEST-restructure`
+3. If you work doesn't belong to a specific ticket - create a ticket first add the requirements you are meeting with this ticket and then follow step 2 for naming PR
