@@ -9,3 +9,5 @@
 4. Once connected you can go into Test into users to be able to access the collection: <img src="https://user-images.githubusercontent.com/45160510/226196797-bff414ed-8cf1-46f8-896c-fef522d7c6eb.png" width="60%" />
 
 5. To be able to access the different API endpoints, Use this [documentation](https://documenter.getpostman.com/view/10958746/2s93JzMgJK)
+
+6. Take a look at this [PR](https://github.com/cherryontech/squad-debugging-darlings/pull/26) to get more clarity on what endpoints are setup in the BE
