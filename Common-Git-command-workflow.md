@@ -28,9 +28,19 @@ git status
 git push origin <new branch name>
 git status
 ```
-# AFTER MERGE
+### AFTER MERGE
 ```bash
 # switch to the main branch and update local repo
 git checkout main
 git pull
 git branch --delete <branchname>
+```
+### TO Update your working branch with main
+```bash
+git checkout main
+git pull
+
+git checkout <branch-name>
+git merge main
+git commit #if it does NOT automatically fast forward
+```
