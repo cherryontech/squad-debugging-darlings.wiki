@@ -35,7 +35,7 @@ git checkout main
 git pull
 git branch --delete <branchname>
 ```
-### TO Update your working branch with main
+### To update your working branch with main
 ```bash
 git checkout main
 git pull
